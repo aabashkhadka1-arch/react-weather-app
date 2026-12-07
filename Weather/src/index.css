@@ -1,0 +1,156 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+.navbar {
+  background: #1e3a8a;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #facc15;
+}
+
+.main-container {
+  padding: 35px 20px;
+}
+
+.weather-dashboard,
+.info-page {
+  max-width: 750px;
+  margin: 20px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.weather-dashboard > p {
+  margin: 12px 0 25px;
+  color: #64748b;
+}
+
+.weather-dashboard form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.weather-dashboard label {
+  font-weight: bold;
+}
+
+.weather-dashboard input,
+.weather-dashboard select {
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+.weather-dashboard button {
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.weather-dashboard button:hover {
+  background: #1e40af;
+}
+
+.weather-result {
+  margin-top: 30px;
+  padding: 25px;
+  background: #eff6ff;
+  border-radius: 12px;
+}
+
+.weather-result h1 {
+  font-size: 48px;
+  color: #1d4ed8;
+}
+
+.weather-result h3 {
+  text-transform: capitalize;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.weather-details p {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+.error-message {
+  margin-top: 20px;
+  color: #dc2626;
+}
+
+footer {
+  margin-top: 35px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.info-page {
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .weather-dashboard,
+  .info-page {
+    padding: 22px;
+  }
+}
